@@ -81,3 +81,5 @@ create_cold_standby.sh
 data/conf/postfix/postfix-tlspol
 tests/php/vendor/
 tests/php/.phpunit.cache/
+data/assets/ssl/*
+data/conf/rspamd/override.d/worker-controller-password.inc
